@@ -9,9 +9,7 @@
 
 A simple DIY analog brightness controller and custom LED ambient lighting setup for behind-the-monitor bias lighting and an under-desk glow. Powered from USB (5V), boosted to 12V, and controlled with an **IRFZ44N N-channel MOSFET** and a **10kΩ potentiometer**.
 
-<!-- PHOTO 1: monitor with the LEDs on
-<img src="assets/monitor_lit.jpg" alt="Monitor with LED backlight" width="600">
--->
+<img src="assets/IMG20261220000509.jpg" alt="Monitor with LED backlight" width="600">
 
 ---
 
@@ -47,15 +45,11 @@ To control the brightness without a microcontroller and without PWM flicker, I m
 
 ### The controller
 
-<!-- PHOTO 2: LED controller with potentiometer etc.
-<img src="assets/controller.jpg" alt="LED controller with potentiometer" width="500">
--->
+<img src="assets/IMG20261220000907.jpg" alt="LED controller with potentiometer, switch, step-up converter and MOSFET" width="500">
 
 ### How the LEDs are mounted
 
-<!-- PHOTO 3: back of the monitor, shows how the LEDs are attached
-<img src="assets/monitor_back.jpg" alt="Back of monitor showing LED mounting" width="500">
--->
+<img src="assets/IMG20261220000246.jpg" alt="Back of the monitor showing how the LEDs are attached" width="500">
 
 ---
 
@@ -85,7 +79,7 @@ To control the brightness without a microcontroller and without PWM flicker, I m
    - The **Source** is tied to `GND`.
    - The **10kΩ potentiometer** (wired between `+12V` and `GND`) adjusts the voltage on the MOSFET **Gate**, which changes its resistance and controls how much current can flow back to ground through the LEDs.
 
-> **Note on potentiometer range:** the IRFZ44N only turns on at around 3.8V-4.2V on the gate, so the real brightness adjustment happens in a very narrow part of the knob's rotation.
+> **Note on potentiometer range:** the IRFZ44N only turns on at around 3.8V-4.2V on the gate, so the real brightness adjustment happens in a very very narrow part of the knob's rotation.
 
 ---
 
@@ -135,4 +129,4 @@ It's a prototype, so there's room to improve, but it works.
 
 ---
 
-<sub>Ain't nothing like long nights, warm MOSFETs and hours of staring at a knob that only works in the the middle 3% of its rotation.</sub>
+<sub>Ain't nothing like dirty desks, hot glue burns and hours of staring at a knob that only works in the middle 2% of its rotation. Also making the led strips is so so boring.</sub>

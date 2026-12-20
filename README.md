@@ -36,9 +36,9 @@ To control the brightness without a microcontroller and without PWM flicker, I m
 
 ### Current handling
 
-- **In theory:** the MOSFET side should handle around **5A** (with a heatsink).
-- **In reality:** I don't know the output ratings of the step-up module or the USB breakout board, so the real limit is unknown. It's probably much lower than 5A, especially from a USB port, so test with a small load first.
-
+- **In theory:** the MOSFET side should handle around **5A** (with a heatsink) with dimming.
+- **In reality:** I don't know the output ratings of the step-up module or the USB breakout board, so the real limit is unknown. It's probably much lower than 5A, especially from a USB port, so test with a small load first. 
+- **Even more amps:** To push it to these **5A** i would use **12v dc** psu instead of USB port and step up module. If we were to run these leds at full power constantly we could output around **15-20A** since mofsets don't heat up much when fully open or closed. To push even higher we could you **two mofsets**(two heatsinks or one big) to split the load and get around **10A** with dimmimg and **30-40A** on fully open gate(**12V** on gate)
 ---
 
 ## The build

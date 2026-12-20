@@ -64,7 +64,7 @@ To control the brightness without a microcontroller and without PWM flicker, I m
 | **Heatsink** | Small aluminum TO-220 heatsink | Optional for small loads, recommended for higher current |
 | **Potentiometer** | **10kΩ** linear | Controls gate voltage (`V_GS`) for brightness |
 | **LEDs** | **5mm yellow** (~2.1V forward voltage) | Series strings of 5 per branch |
-| **Resistors** | **33Ω** (0.25W) | 1 per series string of 5 LEDs |
+| **Resistors** | **66Ω** (0.25W) | 1 per series string of 5 LEDs |
 | **Wiring** | **24 AWG** copper wire | Salvaged from Ethernet (Cat5e/Cat6) cable |
 
 ---
@@ -91,7 +91,7 @@ To control the brightness without a microcontroller and without PWM flicker, I m
 | :--- | :--- | :--- | :--- |
 | **USB-C breakout** (`VBUS` / `GND`) | Step-up converter (`IN+` / `IN-`) | 24 AWG | 5V DC input (`D-` / `D+` unused) |
 | **Step-up converter** (`OUT+` / `OUT-`) | DPST switch (input pins 1 & 2) | 24 AWG | 12V boosted power |
-| **DPST switch output `+12V`** | LED branches (resistor side) & potentiometer (right pin) | 24 AWG | Switched `+12V` rail |
+| **DPST switch output `+12V`** | LED branc7hes (resistor side) & potentiometer (right pin) | 24 AWG | Switched `+12V` rail |
 | **DPST switch output `GND`** | IRFZ44N `Source` (pin 3) & potentiometer (left pin) | 24 AWG | Switched common ground |
 | **Potentiometer middle pin (wiper)** | IRFZ44N `Gate` (pin 1) | 24 AWG | Variable control voltage |
 | **LED branches** (cathode side) | IRFZ44N `Drain` (pin 2) | 24 AWG | Low-side return path |
